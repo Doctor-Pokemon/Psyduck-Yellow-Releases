@@ -2,6 +2,17 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.9.0.0 — November 29, 2026
+**All features may not be in final version.**
+- Crash fix: moving items between the Bag and the PC item storage no longer crashes.
+- Story flow: the Magnet Train stays closed for safety checks until your first trip to Olivine City; call Steven after becoming Champion and he meets you in Olivine's port building; in Johto you stay with your Aunt in New Bark Town; winning the Kanto League takes you straight into the Hall of Fame with Professor Oak.
+- You play as Red in Kanto, in the overworld (walking, running, cycling, surfing, fishing, saving, healing, climbing ladders) and in battle, until your Aunt hands you a Champion's outfit in Johto.
+- Jesse and James now introduce themselves back to back, with Meowth standing in front of them.
+- The Viridian Gym is HeartGold's own gym again, with its own floor puzzle; Jesse and James still wait at the end.
+- Text fixes: prize and item messages name the item again (for example "Received 3 Oran Berries!" at the Battle Frontier scratch-off stall), and "#DEX" now reads POKéDEX.
+- HMs can be stored in the PC item storage, and the Route 40 Surf guard no longer stops players who already have Surf from Kanto.
+- Gold's fishing pose is fixed (it showed the wrong picture).
+
 ## ALPHA 0.4.6.0 — November 26, 2026
 **All features may not be in final version.**
 - NEW: CRAFTING. Wild Pokémon sometimes drop crafting materials after a battle (Feather, Bark, Spark, Fossil Fragment, Canine Fur and about fifty more); they go into your Bag. Every Pokémon family has its own material.

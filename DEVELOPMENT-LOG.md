@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: November 26, 2026.**
+**Last updated: November 29, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1634,3 +1634,23 @@ What changed since ALPHA 1.8:
 - Not changed: the save layout.
 
 Known issues: Some of the newest lines (Kirk, the TM Machine, the Apricorn Workbench and the people in Bill's Garden) are first drafts. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
+
+
+## November 29, 2026 — ALPHA 0.9.0.0
+
+**All features may not be in final version. Still in the late stages of testing, and complete apart from visual polish.**
+
+[Create ALPHA 0.9.0.0](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/prototype-alpha0900/index.html). It builds from your original USA HeartGold file in your browser; nothing is uploaded. The finished game is named "Pokemon Psyduck Yellow ALPHA 0-9-0-0.nds". If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+
+What changed since ALPHA 0.4.6.0:
+- Crash fix: moving items between the Bag and the PC item storage no longer crashes.
+- Story flow: the Magnet Train stays closed for safety checks until your first trip to Olivine City; call Steven after becoming Champion and he meets you in Olivine's port building; in Johto you stay with your Aunt in New Bark Town; winning the Kanto League takes you straight into the Hall of Fame with Professor Oak.
+- You play as Red in Kanto, in the overworld (walking, running, cycling, surfing, fishing, saving, healing, climbing ladders) and in battle, until your Aunt hands you a Champion's outfit in Johto.
+- Jesse and James now introduce themselves back to back, with Meowth standing in front of them.
+- The Viridian Gym is HeartGold's own gym again, with its own floor puzzle; Jesse and James still wait at the end.
+- Text fixes: prize and item messages name the item again (for example "Received 3 Oran Berries!" at the Battle Frontier scratch-off stall), and "#DEX" now reads POKéDEX.
+- HMs can be stored in the PC item storage, and the Route 40 Surf guard no longer stops players who already have Surf from Kanto.
+- Gold's fishing pose is fixed (it showed the wrong picture).
+- Not changed: the save layout.
+
+Known issues: Some of the newest lines (Steven's meeting call, your Aunt's welcome, the Magnet Train safety notice) are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
