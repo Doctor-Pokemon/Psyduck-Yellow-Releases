@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: November 29, 2026.**
+**Last updated: December 1, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1654,3 +1654,24 @@ What changed since ALPHA 0.4.6.0:
 - Not changed: the save layout.
 
 Known issues: Some of the newest lines (Steven's meeting call, your Aunt's welcome, the Magnet Train safety notice) are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
+
+
+## December 1, 2026 — ALPHA 0.10.0.0
+
+**All features may not be in final version. Still in the late stages of testing, and complete apart from visual polish.**
+
+[Create ALPHA 0.10.0.0](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/prototype-alpha1000/index.html). It builds from your original USA HeartGold file in your browser; nothing is uploaded. The finished game is named "Pokemon Psyduck Yellow ALPHA 0-10-0-0.nds". If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+
+What changed since ALPHA 0.9.0.0:
+- Silph Co. is rebuilt from Yellow's maps at HeartGold's own scale: tall windowed walls, Yellow's furniture drawn from HeartGold's models, floor-label signs, stairs in the lobby next to the counter, and an elevator that runs between the lobby and the Rotom Room. Yellow's office workers and their takeover lines are there too, and the nurse on the ninth floor heals your party like in Yellow. Every Silph Co. trainer you beat now stays gone (this fixes a soft lock on the tenth floor).
+- The Pokémon Tower is rebuilt in the style of Lavender Town's House of Memories, with drawn graves, stairs and walls. Without the Silph Scope every wild Pokémon in the Tower is an unidentified GHOST that cannot be caught: it dodges every Ball, hits hard with Shadow Ball and only leaves when you run. With the Scope, the real Gastly, Haunter and Cubone appear. The Marowak on the sixth floor needs the Scope too: without it the GHOST there flees and keeps blocking the stairs; with it you fight the real Alolan Marowak, which can never be caught.
+- Mt. Moon and Victory Road are rebuilt in a proper cave look with HeartGold's own cave ladders; Victory Road's Strength puzzle works exactly as before.
+- Kanto's Safari Zone is now a copy of HeartGold's Safari Zone with Yellow's Safari Game (entry fee, Safari Balls and Yellow's wild Pokémon), including Yellow's fishing in its ponds.
+- Lt. Surge now gives you the Ride Pager (it opens the Fly map from the Bag, with a Dragonite carrying you). After you become Champion, Steven upgrades it to the Warp Key, which teleports you to a Pokémon Center you have visited. Warp panels stand in the Pokémon Centers of those towns.
+- Pal Park's Catching Show stocks six regional forms each day, and Houndour is back on Route 7 at night after your first Hall of Fame.
+- The Oval Charm now raises the chance of an Egg at the Day Care, the Exp. Charm doubles the experience you earn from the Bag, and 23 Bag items have proper descriptions. A Rotom Catalog can be found in the Rotom Room.
+- Crash fix: using the Fly map from the Bag at the Battle Frontier no longer crashes on a real 3DS.
+- The Pokémon Tower exit no longer loops you back inside.
+- Not changed: the save layout.
+
+Known issues: Some of the newest lines (Steven's meeting call, your Aunt's welcome, the Magnet Train safety notice, Steven's Warp Key speech) are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. The GHOSTs' battle text is HeartGold's own, not Yellow's. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.

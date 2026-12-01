@@ -2,6 +2,18 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.10.0.0 — December 1, 2026
+**All features may not be in final version.**
+- Silph Co. is rebuilt from Yellow's maps at HeartGold's own scale: tall windowed walls, Yellow's furniture drawn from HeartGold's models, floor-label signs, stairs in the lobby next to the counter, and an elevator that runs between the lobby and the Rotom Room. Yellow's office workers and their takeover lines are there too, and the nurse on the ninth floor heals your party like in Yellow. Every Silph Co. trainer you beat now stays gone (this fixes a soft lock on the tenth floor).
+- The Pokémon Tower is rebuilt in the style of Lavender Town's House of Memories, with drawn graves, stairs and walls. Without the Silph Scope every wild Pokémon in the Tower is an unidentified GHOST that cannot be caught: it dodges every Ball, hits hard with Shadow Ball and only leaves when you run. With the Scope, the real Gastly, Haunter and Cubone appear. The Marowak on the sixth floor needs the Scope too: without it the GHOST there flees and keeps blocking the stairs; with it you fight the real Alolan Marowak, which can never be caught.
+- Mt. Moon and Victory Road are rebuilt in a proper cave look with HeartGold's own cave ladders; Victory Road's Strength puzzle works exactly as before.
+- Kanto's Safari Zone is now a copy of HeartGold's Safari Zone with Yellow's Safari Game (entry fee, Safari Balls and Yellow's wild Pokémon), including Yellow's fishing in its ponds.
+- Lt. Surge now gives you the Ride Pager (it opens the Fly map from the Bag, with a Dragonite carrying you). After you become Champion, Steven upgrades it to the Warp Key, which teleports you to a Pokémon Center you have visited. Warp panels stand in the Pokémon Centers of those towns.
+- Pal Park's Catching Show stocks six regional forms each day, and Houndour is back on Route 7 at night after your first Hall of Fame.
+- The Oval Charm now raises the chance of an Egg at the Day Care, the Exp. Charm doubles the experience you earn from the Bag, and 23 Bag items have proper descriptions. A Rotom Catalog can be found in the Rotom Room.
+- Crash fix: using the Fly map from the Bag at the Battle Frontier no longer crashes on a real 3DS.
+- The Pokémon Tower exit no longer loops you back inside.
+
 ## ALPHA 0.9.0.0 — November 29, 2026
 **All features may not be in final version.**
 - Crash fix: moving items between the Bag and the PC item storage no longer crashes.
