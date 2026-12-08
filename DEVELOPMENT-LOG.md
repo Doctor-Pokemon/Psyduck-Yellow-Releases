@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: December 1, 2026.**
+**Last updated: December 8, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1675,3 +1675,32 @@ What changed since ALPHA 0.9.0.0:
 - Not changed: the save layout.
 
 Known issues: Some of the newest lines (Steven's meeting call, your Aunt's welcome, the Magnet Train safety notice, Steven's Warp Key speech) are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. The GHOSTs' battle text is HeartGold's own, not Yellow's. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
+
+
+## December 8, 2026 — ALPHA 0.11.0.0
+
+**All features may not be in final version. Still in the late stages of testing, and complete apart from visual polish.**
+
+[Create ALPHA 0.11.0.0](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/prototype-alpha1100/index.html). It builds from your original USA HeartGold file in your browser; nothing is uploaded. The finished game is named "Pokemon Psyduck Yellow ALPHA 0-11-0-0.nds". If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+
+What changed since ALPHA 0.10.0.0:
+- Fixed: a Rare Candy used on a level 100 Pokémon no longer uses up the whole stack.
+- Crash fix: Continue no longer crashes when your lead Pokémon is in a regional forme.
+- Crash fixes: the end of every Jesse and James double battle, and the Route 34 Day Care scene and doors in Johto.
+- A regional forme no longer carries over to an evolution that does not have that forme.
+- You now start with Psyduck or Eevee. Togepi is no longer a starter choice.
+- Until Professor Oak upgrades your Pokédex in Johto, Pokémon only evolve into the original 151.
+- Champion Blue's team now has Golduck in place of Jolteon when Psyduck was his starter.
+- Kanto's Trainers use only the original 151 Pokémon, and Trainers who had no name now have one.
+- Blue leads the Viridian Gym after your first Hall of Fame. The Gym sign no longer gives the leader away before that.
+- Lines that spoke of Red as someone else now use your own name.
+- Johto's opening is tidied up: Oak meets you at Mr. Pokémon's House, the Cherrygrove Guide Gent gives a Soothe Bell, and you visit your Aunt before leaving New Bark Town. A girl no longer gets the outfit talk.
+- New opening scene: Psyduck and the Pink Duck at the pond.
+- New ways to evolve: Primeape (knowing Rage Fist), Stantler (knowing Psyshield Bash), Gimmighoul (999 Gimmighoul Coins in the Bag) and Bisharp (win three wild battles against Bisharp holding a Leader's Crest while yours holds one, then level it up).
+- After the Johto Hall of Fame, Gimmighoul can be found once a day in hiding places around Kanto and Johto, and Bisharp appear in Victory Road.
+- The Pal Park Catching Show now unlocks regional formes in three steps with your Hall of Fame entries. It replaces the Form Trader.
+- Fixed: Headbutting trees drops Bark again, direction signs work again, Gym Leader TM recipes unlock with the Badge, and the man blocking the Route 5 Underground Path leaves once you have the Cascade Badge and S.S. Ticket.
+- Fixed: a dialogue loop with Janine, the Fuchsia Warden's appearance, the Surf sprite of the Red costume, and where Jesse, James and Meowth stand.
+- The Beast Ball has its own throw graphics, and the Moon Ball now works at 4x on Psyduck.
+
+Known issues: Celebi cannot be obtained in this version. If you change PC Boxes with a save editor, the game may report a corrupted save and load the previous one. Back up your save before editing it. Some of the newest lines are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. The GHOSTs' battle text is HeartGold's own, not Yellow's. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.

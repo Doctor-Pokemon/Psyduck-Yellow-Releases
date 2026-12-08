@@ -2,6 +2,27 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.11.0.0 — December 8, 2026
+**All features may not be in final version.**
+- Fixed: a Rare Candy used on a level 100 Pokémon no longer uses up the whole stack.
+- Crash fix: Continue no longer crashes when your lead Pokémon is in a regional forme.
+- Crash fixes: the end of every Jesse and James double battle, and the Route 34 Day Care scene and doors in Johto.
+- A regional forme no longer carries over to an evolution that does not have that forme.
+- You now start with Psyduck or Eevee. Togepi is no longer a starter choice.
+- Until Professor Oak upgrades your Pokédex in Johto, Pokémon only evolve into the original 151.
+- Champion Blue's team now has Golduck in place of Jolteon when Psyduck was his starter.
+- Kanto's Trainers use only the original 151 Pokémon, and Trainers who had no name now have one.
+- Blue leads the Viridian Gym after your first Hall of Fame. The Gym sign no longer gives the leader away before that.
+- Lines that spoke of Red as someone else now use your own name.
+- Johto's opening is tidied up: Oak meets you at Mr. Pokémon's House, the Cherrygrove Guide Gent gives a Soothe Bell, and you visit your Aunt before leaving New Bark Town. A girl no longer gets the outfit talk.
+- New opening scene: Psyduck and the Pink Duck at the pond.
+- New ways to evolve: Primeape (knowing Rage Fist), Stantler (knowing Psyshield Bash), Gimmighoul (999 Gimmighoul Coins in the Bag) and Bisharp (win three wild battles against Bisharp holding a Leader's Crest while yours holds one, then level it up).
+- After the Johto Hall of Fame, Gimmighoul can be found once a day in hiding places around Kanto and Johto, and Bisharp appear in Victory Road.
+- The Pal Park Catching Show now unlocks regional formes in three steps with your Hall of Fame entries. It replaces the Form Trader.
+- Fixed: Headbutting trees drops Bark again, direction signs work again, Gym Leader TM recipes unlock with the Badge, and the man blocking the Route 5 Underground Path leaves once you have the Cascade Badge and S.S. Ticket.
+- Fixed: a dialogue loop with Janine, the Fuchsia Warden's appearance, the Surf sprite of the Red costume, and where Jesse, James and Meowth stand.
+- The Beast Ball has its own throw graphics, and the Moon Ball now works at 4x on Psyduck.
+
 ## ALPHA 0.10.0.0 — December 1, 2026
 **All features may not be in final version.**
 - Silph Co. is rebuilt from Yellow's maps at HeartGold's own scale: tall windowed walls, Yellow's furniture drawn from HeartGold's models, floor-label signs, stairs in the lobby next to the counter, and an elevator that runs between the lobby and the Rotom Room. Yellow's office workers and their takeover lines are there too, and the nurse on the ninth floor heals your party like in Yellow. Every Silph Co. trainer you beat now stays gone (this fixes a soft lock on the tenth floor).
