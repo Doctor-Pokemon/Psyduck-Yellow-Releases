@@ -2,6 +2,15 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.11.1.0 — December 10, 2026
+**All features may not be in final version.**
+- Johto has now been thoroughly tested from start to finish.
+- Your own Zacian and Zamazenta now change forme when a battle starts if they hold the Rusted Sword or Rusted Shield, with Behemoth Blade or Behemoth Bash in place of Iron Head, and change back when it ends.
+- Your own Xerneas now takes its Active Mode forme in battle.
+- New Key Items: the Adamant Crystal, the Lustrous Globe and the Griseous Core. Use them on Dialga, Palkia and Giratina to change their formes, and use them again to change back. None of them is used up.
+- Giratina now changes forme only with the Griseous Core, like Dialga and Palkia with their items. The Griseous Orb no longer changes the forme; it keeps its own held boost.
+- Fixed: in Mt. Moon, climbing the ladder up from B2F now puts you where you can walk east out to Route 4. Before, every step toward the exit took you back down the ladder.
+
 ## ALPHA 0.11.0.0 — December 8, 2026
 **All features may not be in final version.**
 - Fixed: a Rare Candy used on a level 100 Pokémon no longer uses up the whole stack.

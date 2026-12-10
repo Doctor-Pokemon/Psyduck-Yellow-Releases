@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: December 8, 2026.**
+**Last updated: December 10, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1704,3 +1704,20 @@ What changed since ALPHA 0.10.0.0:
 - The Beast Ball has its own throw graphics, and the Moon Ball now works at 4x on Psyduck.
 
 Known issues: Celebi cannot be obtained in this version. If you change PC Boxes with a save editor, the game may report a corrupted save and load the previous one. Back up your save before editing it. Some of the newest lines are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. The GHOSTs' battle text is HeartGold's own, not Yellow's. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
+
+
+## December 10, 2026 — ALPHA 0.11.1.0
+
+**All features may not be in final version. Still in the late stages of testing, and complete apart from visual polish.**
+
+[Create ALPHA 0.11.1.0](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/prototype-alpha1110/index.html). It builds from your original USA HeartGold file in your browser; nothing is uploaded. The finished game is named "Pokemon Psyduck Yellow ALPHA 0-11-1-0.nds". If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+
+What changed since ALPHA 0.11.0.0:
+- Johto has now been thoroughly tested from start to finish.
+- Your own Zacian and Zamazenta now change forme when a battle starts if they hold the Rusted Sword or Rusted Shield, with Behemoth Blade or Behemoth Bash in place of Iron Head, and change back when it ends.
+- Your own Xerneas now takes its Active Mode forme in battle.
+- New Key Items: the Adamant Crystal, the Lustrous Globe and the Griseous Core. Use them on Dialga, Palkia and Giratina to change their formes, and use them again to change back. None of them is used up.
+- Giratina now changes forme only with the Griseous Core, like Dialga and Palkia with their items. The Griseous Orb no longer changes the forme; it keeps its own held boost.
+- Fixed: in Mt. Moon, climbing the ladder up from B2F now puts you where you can walk east out to Route 4. Before, every step toward the exit took you back down the ladder.
+
+Known issues: Celebi cannot be obtained in this version. If you change PC Boxes with a save editor, the game may report a corrupted save and load the previous one. Back up your save before editing it. Some of the newest lines are first drafts. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. The GHOSTs' battle text is HeartGold's own, not Yellow's. Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later. While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner). Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts. The Griseous Orb's held damage boost has not been measured in battle yet; only that its data is unchanged. Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
