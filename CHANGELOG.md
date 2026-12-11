@@ -2,6 +2,10 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.11.2.0 — December 11, 2026
+**All features may not be in final version.**
+- A new title screen on the bottom screen: Psyduck floats on a swim ring at sunset while clouds drift by and the sea streams past, and it opens its mouth now and then.
+
 ## ALPHA 0.11.1.0 — December 10, 2026
 **All features may not be in final version.**
 - Johto has now been thoroughly tested from start to finish.
