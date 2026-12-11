@@ -11,7 +11,7 @@ HOW TO PLAY
 2. Choose your OWN, original, unmodified USA HeartGold .nds file (not another prototype).
 3. Click "Create my playable NDS", wait for the checks to finish, then download the result ("Pokemon Psyduck Yellow ALPHA 0-11-2-0.nds") and load it in your DS emulator.
 4. Start a NEW GAME. Saves from older versions do not work. Keep this build and its saves separate, and never reuse emulator save states between versions.
-Nothing is uploaded; the patching happens in your browser and every step is hash-checked. Expected final SHA256: bc6a341e957f2a60db2526f81fde085d799f4669c139782fa0f747bc7deb0b1c
+Nothing is uploaded; the patching happens in your browser and every step is hash-checked. Expected final SHA256: 71dc2c39af3830f3da6ab6413aa14abf8286c9bc965508778a039c8294cdb4be
 
 GAME FEATURES
 STORY AND REGIONS

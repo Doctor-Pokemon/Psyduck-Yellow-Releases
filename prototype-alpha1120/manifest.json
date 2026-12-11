@@ -2,7 +2,7 @@
   "version": "0010-ALPHA-1120",
   "source_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
   "source_bytes": 134217728,
-  "output_sha256": "bc6a341e957f2a60db2526f81fde085d799f4669c139782fa0f747bc7deb0b1c",
+  "output_sha256": "71dc2c39af3830f3da6ab6413aa14abf8286c9bc965508778a039c8294cdb4be",
   "output_bytes": 206355200,
   "output_name": "Pokemon Psyduck Yellow ALPHA 0-11-2-0.nds",
   "cumulative": true,
@@ -31,8 +31,8 @@
     },
     {
       "url": "0039-art-to-alpha1120.xdelta",
-      "bytes": 3710359,
-      "sha256": "4eb37ae39f7d125af67e2a358e34be6576273a4a03ddbeee3b57fdedb6fddce4"
+      "bytes": 3700356,
+      "sha256": "a3bded9964c01df25134dc84125ed4086181f55ae6dd5dfbc4c444610004295a"
     }
   ]
 }
