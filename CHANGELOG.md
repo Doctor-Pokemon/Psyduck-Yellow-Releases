@@ -2,6 +2,17 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.11.3.0 — December 13, 2026
+**All features may not be in final version.**
+- Reworked Pokémon Tower's MAROWAK Ghost scene with special post-battle content, including an optional Special Gift CUBONE which ONLY evolves into an Alolan Marowak at level 28 only at night.
+- The Rocket Hideout, the Pokémon Tower and the Silph Co. takeover are now finished in that order, with Team Rocket Grunts keeping the way.
+- The roadblocks of HeartGold are back on the maps in use: Cut trees, Rock Smash rocks and Strength boulders.
+- Route 6 has its western forest border, and the gatehouse south of Saffron City stays in view.
+- Every floor of the multi-floor buildings and ship decks has a floor label.
+- Shops sell up to 999 of an item at a time.
+- A shared Day Care on Route 5, and changes to the Celadon Game Corner, its coin prizes and dialogue.
+- Kirk, on Route 2, gives away his spare Apricorn Box.
+
 ## ALPHA 0.11.2.0 — December 11, 2026
 **All features may not be in final version.**
 - A new title screen on the bottom screen: Psyduck floats on a swim ring at sunset while clouds drift by and the sea streams past, and it opens its mouth now and then.
