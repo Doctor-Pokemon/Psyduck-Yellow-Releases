@@ -2,6 +2,20 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## ALPHA 0.12.0.0 — December 15, 2026
+**All features may not be in final version.**
+- Autosave. The game now saves for you after a Pokémon Center heal, after each Badge and after the story fights in Mt. Moon, the Pokémon Tower, the Rocket Hideout and Silph Co. It starts switched on.
+- Author Zander waits just north of the Route 1 gatehouse in Viridian City once you carry Oak's Pokédex, and gives you the Trainer Journal Key Item. Open it and use the touch screen to switch autosave on or off. You can find him again at home in Viridian City's nickname house.
+- James, with his Arcanine and Houndour, now works in Professor Elm's lab after the Johto Hall of Fame, and has a thank-you gift for the Champion.
+- The Rocket Hideout has real stairs. Day Care eggs follow HeartGold's rules for baby Pokémon, with Tauros and Miltank pairing too. Johto's town Marts sell the Lax Incense, and the Pewter Museum's fossil gift waits until it should.
+- Scene touch-ups: BLUE bursts out of the Captain's Quarters on the S.S. Anne and walks up to you in Silph Co.; Jessie and James face you before they speak in the Pokémon Tower; the Rocket trio ambush from the front in Mt. Moon; Steven runs up the moment you leave the Saffron Gym with the Marsh Badge; Silph Co.'s chairman is a Gentleman now and the door to Giovanni fits its walls.
+- Diglett's Cave: rocks and a Strength boulder seal the Route 11 exit from the inside, so the sleeping Snorlax cannot be walked around.
+- Rock Tunnel has a new look: HeartGold's own cave walls, real ladders (an up ladder climbs when you press up from its foot) and a grey floor.
+- Saffron City's south gatehouse brings you out into Saffron with its buildings drawn, and Damian (the Charmander gift) stands at the top of Nugget Bridge.
+- Fixed two crashes seen on a real 3DS: walking from Route 2 into Viridian City, and using the Ride Pager or Warp Key from the Bag.
+- The Hall of Fame no longer shows a wrong little sprite in the corner for each team member.
+- The game's banner (the title shown by launchers and the 3DS Home Menu) shows the version. For a 3DS with TWiLight Menu there are optional extras: box art and a Home Menu shortcut (CIA), with instructions below.
+
 ## ALPHA 0.11.3.0 — December 13, 2026
 **All features may not be in final version.**
 - Reworked Pokémon Tower's MAROWAK Ghost scene with special post-battle content, including an optional Special Gift CUBONE which ONLY evolves into an Alolan Marowak at level 28 only at night.
