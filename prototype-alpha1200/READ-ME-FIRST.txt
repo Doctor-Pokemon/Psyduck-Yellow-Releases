@@ -76,7 +76,7 @@ WHAT IS NEW SINCE ALPHA 0.11.3.0
 - The game's banner (the title shown by launchers and the 3DS Home Menu) shows the version. For a 3DS with TWiLight Menu there are optional extras: box art and a Home Menu shortcut (CIA), with instructions below.
 
 WHAT HAS BEEN TESTED
-The developer has played New Game through the Kanto league and first Hall of Fame on a real 3DS, and Johto has been thoroughly tested. The newest changes, including the Pokémon Tower scene, were checked in emulator tests only. An automatic crash check runs this project's scenes in the emulator before release. Expect bugs, including possible softlocks.
+The developer has played New Game through the Kanto league and first Hall of Fame, and through the Johto league and second Hall of Fame, on a real 3DS, and has played most of the content after the second Hall of Fame. The newest changes, including the Pokémon Tower scene, were checked in emulator tests only. An automatic crash check runs this project's scenes in the emulator before release. Expect bugs, including possible softlocks.
 
 KNOWN ISSUES
 - Save editors do not recognise the new Cubone and its Marowak yet; do not edit them there.
