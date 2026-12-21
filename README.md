@@ -2,7 +2,7 @@
 
 Downloads for **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold (starting Psyduck / Eevee, and more).
 
-> ## ⚠️ PRE-RELEASE — STILL BEING TESTED
+> ## Testing, bug fixes, and other updates will continue if/as needed.
 > The newest release (**v1.0.0**) is still in the late stages of testing, and complete apart from visual polish. *All features may not be in final version.* If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
 > The **Kanto campaign (Pallet Town to your first Hall of Fame)** and the **Johto postgame (to the second Hall of Fame)** are built, plus **crafting** and **Bill's Garden**. Expect bugs, including softlocks.
 
