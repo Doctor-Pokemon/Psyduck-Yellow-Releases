@@ -2,6 +2,15 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## v1.0.0 — December 21, 2026
+**All features may not be in final version.**
+- Fixed: town story scenes that never started in Vermilion, Violet, Cianwood, Olivine, Mahogany and Blackthorn (for example, Steven now acts when you reach him in Vermilion).
+- Fixed: crashes on real hardware when leaving some buildings in Goldenrod City, and when opening a wall map.
+- Fixed: the warp pad menu sent you to the wrong town for Cianwood, Goldenrod and Ecruteak.
+- New warp pads in Pallet Town, New Bark Town, the Lake of Rage, the Safari Zone, the Battle Frontier and at the Indigo Plateau.
+- Victory Road has new art on all three floors, and its second and third floors have a new layout.
+- The man on Route 32 now stops you only once, and only if you have no Johto badge.
+
 ## ALPHA 0.12.1.0 — December 17, 2026
 **All features may not be in final version.**
 - The gift Cubone (Lisa) and the Pokémon Tower Marowak (Cathy) now arrive with their own Original Trainer names and IDs, Poké Ball, Ability and Nature. Both are female with perfect IVs, and neither is ever shiny.

@@ -1,0 +1,38 @@
+{
+  "version": "0100-V100",
+  "source_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+  "source_bytes": 134217728,
+  "output_sha256": "4d573917e59aa8082f03733f4179e628d1a61cf67e13283f8b8f41e107435e91",
+  "output_bytes": 208376064,
+  "output_name": "Pokemon Psyduck Yellow v1-0-0.nds",
+  "cumulative": true,
+  "roundtrip_verified": true,
+  "status": "Release. All features may not be in final version. Kanto through the first Hall of Fame plus the Johto postgame to the second Hall of Fame, crafting and Bill's Garden",
+  "browser_patch_stages": [
+    {
+      "url": "prototype-0037-expanded.xdelta",
+      "bytes": 31249946,
+      "sha256": "05dae8773b3309562f66ba705e26d1d13a0482df6e109f991eda777116a6066f"
+    },
+    {
+      "url": "0037-to-0038.xdelta",
+      "bytes": 10238,
+      "sha256": "a5f4f6112a2a075d295cf75a26b83d983787284db3e754c9c20fc212ce53896b"
+    },
+    {
+      "url": "0038-to-0039.xdelta",
+      "bytes": 80627,
+      "sha256": "ca0446aa012763c16b1a3df6eda32eebd5e6bd4df7805efbf96288451a6170ab"
+    },
+    {
+      "url": "0039-to-0039-art.xdelta",
+      "bytes": 8418,
+      "sha256": "0c0a17f1400d5317054f0e74464b54c6b43144a20eb6aa6902d8ece347121689"
+    },
+    {
+      "url": "0039-art-to-v100.xdelta",
+      "bytes": 4357617,
+      "sha256": "41e11ef19d92bf13ea12e4e0ed41577bf1c61f287c0fc596778fa85548cba2c7"
+    }
+  ]
+}
