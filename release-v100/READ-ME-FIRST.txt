@@ -94,7 +94,6 @@ KNOWN ISSUES
 - Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet.
 - The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts.
 - The Griseous Orb's held damage boost has not been measured in battle yet; only that its data is unchanged.
-- Catching the new legendary Pokémon, the weekly rollover of the daily encounter and the real Mew and Arceus conditions have not been tested end to end.
 
 CREDITS AND THANKS
 From the bottom of our hearts, thank you to everyone whose work and resources made Psyduck Yellow possible:
