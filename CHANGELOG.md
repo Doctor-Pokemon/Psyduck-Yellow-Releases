@@ -2,13 +2,17 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
-## v1.0.0 — December 21, 2026
+## v1.0.0 — December 22, 2026
 **All features may not be in final version.**
 - Fixed: town story scenes that never started in Vermilion, Violet, Cianwood, Olivine, Mahogany and Blackthorn (for example, Steven now acts when you reach him in Vermilion).
 - Fixed: crashes on real hardware when leaving some buildings in Goldenrod City, and when opening a wall map.
 - Fixed: the warp pad menu sent you to the wrong town for Cianwood, Goldenrod and Ecruteak.
 - New warp pads in Pallet Town, New Bark Town, the Lake of Rage, the Safari Zone, the Battle Frontier and at the Indigo Plateau.
 - Victory Road has new art on all three floors, and its second and third floors have a new layout.
+- Fixed: Victory Road's walls, cliffs and raised platforms did not match their art (invisible walls, cliffs you could walk through, edges that let you step onto a platform). Platforms now have closed north and east edges and are entered by their stairs, and the exit to the Indigo Plateau on the second floor is in the north wall.
+- Fixed: Victory Road's entrance now works like other exits: you can walk across the doormat tiles, and only pressing down on them leaves the cave, so the first boulder can be pushed.
+- Moltres in Victory Road now appears only after your first Kanto Hall of Fame, and it is gone for good once you catch it.
+- Fixed: Cerulean City's name sign now appears when you enter the city.
 - The man on Route 32 now stops you only once, and only if you have no Johto badge.
 
 ## ALPHA 0.12.1.0 — December 17, 2026
