@@ -79,7 +79,6 @@ The developer has played New Game through the Kanto league and first Hall of Fam
 KNOWN ISSUES
 - Save editors do not recognise the new Cubone and its Marowak yet; do not edit them there.
 - Celebi cannot be obtained in this version.
-- Some of the newest lines are first drafts.
 - The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold.
 - A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress.
 - Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto.
