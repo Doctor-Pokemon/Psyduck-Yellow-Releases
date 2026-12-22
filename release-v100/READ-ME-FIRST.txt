@@ -78,22 +78,12 @@ The developer has played New Game through the Kanto league and first Hall of Fam
 
 KNOWN ISSUES
 - Save editors do not recognise the new Cubone and its Marowak yet; do not edit them there.
-- The new Cubone and Marowak share the ordinary Cubone and Marowak Pokédex numbers and have no pages of their own.
-- The game's own blinking TOUCH TO START text can cover part of the swim ring on the title screen.
 - Celebi cannot be obtained in this version.
-- The new Victory Road floors have been played on a real 3DS, but not every boulder and switch combination has been tried. A boulder can be pushed into a spot that blocks your way; leave the floor and come back to reset it.
-- If you change PC Boxes with a save editor, the game may report a corrupted save and load the previous one. Back up your save before editing it.
 - Some of the newest lines are first drafts.
-- Autosave after the story fights, the new Rock Tunnel look and hatching an egg have been checked in emulator tests only, not yet played on a real 3DS.
 - The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold.
 - A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress.
-- The GHOSTs' battle text is HeartGold's own, not Yellow's.
-- Some TM and Poké Ball recipes need materials that no Pokémon in Kanto drops before the first Hall of Fame; they become craftable later.
-- While two Pokémon are fused, the partner is stored in the save and shows nowhere else: do not release, trade away or deposit the fused Pokémon before splitting it (the Box Link's GET PARTNER button returns a partner).
 - Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto.
-- Many of the added Gen 5-9 items still show a "?" icon in the bag. The Catching Charm, the Glimmering Charm and one of the two Shiny Charm items do nothing yet.
 - The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts.
-- The Griseous Orb's held damage boost has not been measured in battle yet; only that its data is unchanged.
 
 CREDITS AND THANKS
 From the bottom of our hearts, thank you to everyone whose work and resources made Psyduck Yellow possible:
