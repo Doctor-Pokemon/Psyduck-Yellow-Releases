@@ -2,6 +2,18 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
 
+## v1.1.0 — December 25, 2026
+
+- **Builds on v1.0.0.** **All features may not be in final version.**
+- **Celebi can now be obtained.** After your Johto Hall of Fame, Professor Oak calls: take what he gives you to Kurt, then to the Ilex Forest shrine.
+- **A new quest:** an Odd Keystone, the wisps that fill it, and Spiritomb.
+- **Zander's house** in Ecruteak City: meet Mystic and their pets, and be rewarded for what you have achieved.
+- **Apricorn crafting:** more recipes, Kurt teaches some as you earn Johto badges, and you can now choose how many Balls to make at once.
+- Wild Pokémon now open up in steps: the first two generations until your Kanto Hall of Fame, the first four after it, and the rest after your Johto Hall of Fame.
+- A Dragon-type challenge with Regice in the Ice Path. Moltres no longer appears in Victory Road.
+- After winning a league you now wake up in bed: in Pallet Town after Kanto, in New Bark Town after Johto.
+- Fixed: crashes found in play testing, including in the Bell Tower and the Ecruteak Dance Theater, when smashing rocks and when using the Pokémon Box Link.
+
 ## v1.0.0 — December 22, 2026
 **All features may not be in final version.**
 - Fixed: town story scenes that never started in Vermilion, Violet, Cianwood, Olivine, Mahogany and Blackthorn (for example, Steven now acts when you reach him in Vermilion).

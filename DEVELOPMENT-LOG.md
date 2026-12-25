@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: December 22, 2026.**
+**Last updated: December 25, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1810,3 +1810,15 @@ What changed since ALPHA 0.12.1.0:
 - The man on Route 32 now stops you only once, and only if you have no Johto badge.
 
 Known issues: Save editors do not recognise the new Cubone and its Marowak yet; do not edit them there. Celebi cannot be obtained in this version. The Red costume does not cover a few special poses (watering with the Squirt Bottle, the Pokéathlon, shaking Apricorn trees); those still show Gold. A few corridors in the Pokémon Tower and Silph Co. look walkable but are closed by invisible tiles under wall faces. They never block progress. Several Johto characters (not the Gym Leaders) still hand out HMs that you already own from Kanto. The custom Eeveelutions do not follow you in the overworld yet (their follower art is not made). Their stats and moves, and those of the four fossil Pokémon, are first drafts.
+
+## December 25, 2026 — v1.1.0
+
+- **Builds on v1.0.0.** **All features may not be in final version.**
+- **Celebi can now be obtained.** After your Johto Hall of Fame, Professor Oak calls: take what he gives you to Kurt, then to the Ilex Forest shrine.
+- **A new quest:** an Odd Keystone, the wisps that fill it, and Spiritomb.
+- **Zander's house** in Ecruteak City: meet Mystic and their pets, and be rewarded for what you have achieved.
+- **Apricorn crafting:** more recipes, Kurt teaches some as you earn Johto badges, and you can now choose how many Balls to make at once.
+- Wild Pokémon now open up in steps: the first two generations until your Kanto Hall of Fame, the first four after it, and the rest after your Johto Hall of Fame.
+- A Dragon-type challenge with Regice in the Ice Path. Moltres no longer appears in Victory Road.
+- After winning a league you now wake up in bed: in Pallet Town after Kanto, in New Bark Town after Johto.
+- Fixed: crashes found in play testing, including in the Bell Tower and the Ecruteak Dance Theater, when smashing rocks and when using the Pokémon Box Link.
