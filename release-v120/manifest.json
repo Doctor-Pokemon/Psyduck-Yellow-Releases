@@ -7,7 +7,7 @@
   "output_name": "Pokemon Psyduck Yellow v1-2-0.nds",
   "cumulative": true,
   "roundtrip_verified": true,
-  "status": "Release. All features may not be in final version. Kanto through the first Hall of Fame plus the Johto postgame to the second Hall of Fame, crafting and Bill's Garden",
+  "status": "Release. Kanto through the first Hall of Fame plus the Johto postgame to the second Hall of Fame, crafting and Bill's Garden",
   "browser_patch_stages": [
     {
       "url": "prototype-0037-expanded.xdelta",

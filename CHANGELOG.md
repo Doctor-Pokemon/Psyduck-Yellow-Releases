@@ -1,10 +1,10 @@
 # Changelog
 
-All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. These are betas for testing; see the [Releases](../../releases) page for the downloads and the patching page.
+All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. See the [Releases](../../releases) page for the downloads and the patching page.
 
 ## v1.2.0 — December 27, 2026
 
-- **Builds on v1.1.0.** **All features may not be in final version.**
+- **Builds on v1.1.0.**
 - **Mega Flygon.** A new Mega Evolution, Ground and Dragon type, with a new Ability, Desert Spirit: Levitate and Tinted Lens in one.
 - **The Flygonite** is a gift from the Dragon Master in the Dragon's Den. If you already passed his quiz, talk to him again.
 - Once you have the Flygonite, something is waiting for you in Blackthorn City.

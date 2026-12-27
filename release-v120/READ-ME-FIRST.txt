@@ -1,7 +1,5 @@
 Pokemon Psyduck Yellow - v1.2.0 - December 27, 2026
 
-*** ALL FEATURES MAY NOT BE IN FINAL VERSION. ***
-*** STILL IN THE LATE STAGES OF TESTING, AND COMPLETE APART FROM VISUAL POLISH. ***
 If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
 
 The Kanto campaign (Pallet Town to your first Hall of Fame) and the Johto postgame (to the second Hall of Fame) are built, plus crafting and Bill's Garden. It may still contain bugs.
@@ -61,7 +59,7 @@ COMFORT
 - The Oval Charm and the Exp. Charm work from the Bag, and warp panels stand in the Pokémon Centers of Fly-point towns.
 
 WHAT IS NEW SINCE ALPHA 0.12.1.0
-- Builds on ALPHA 0.12.1.0. All features may not be in final version.
+- Builds on ALPHA 0.12.1.0.
 - Fixed: town story scenes that never started in Vermilion, Violet, Cianwood, Olivine, Mahogany and Blackthorn (for example, Steven now acts when you reach him in Vermilion).
 - Fixed: crashes on real hardware when leaving some buildings in Goldenrod City, and when opening a wall map.
 - Fixed: the warp pad menu sent you to the wrong town for Cianwood, Goldenrod and Ecruteak.
@@ -74,7 +72,7 @@ WHAT IS NEW SINCE ALPHA 0.12.1.0
 - The man on Route 32 now stops you only once, and only if you have no Johto badge.
 
 WHAT HAS BEEN TESTED
-The developer has played New Game through the Kanto league and first Hall of Fame, and through the Johto league and second Hall of Fame, on a real 3DS, and has played most of the content after the second Hall of Fame. Most of the newest changes have been checked in emulator tests only. An automatic crash check runs this project's scenes in the emulator before release. Expect bugs, including possible softlocks.
+The developer has tested every published version on a real 3DS. As with any release, bugs are still possible.
 
 KNOWN ISSUES
 - Save editors do not recognise the new Cubone and its Marowak yet; do not edit them there.

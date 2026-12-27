@@ -3,7 +3,7 @@
 Downloads for **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold (starting Psyduck / Eevee, and more).
 
 > ## Testing, bug fixes, and other updates will continue if/as needed.
-> The newest release (**v1.2.0**) is still in the late stages of testing, and complete apart from visual polish. *All features may not be in final version.* If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+> The newest release (**v1.2.0**) is out now. If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
 > The **Kanto campaign (Pallet Town to your first Hall of Fame)** and the **Johto postgame (to the second Hall of Fame)** are built, plus **crafting** and **Bill's Garden**. Expect bugs, including softlocks.
 
 ## The game in plain words
@@ -104,7 +104,7 @@ Nothing is uploaded: the patching runs in your browser and every stage is hash-c
 
 ## What is (and isn't) here
 - Patches, patching pages and notes only. **No ROMs, saves or game files are distributed.** You must supply your own legally obtained game.
-- Releases are experimental prototypes. Each release's notes say what has and has not been played.
+- Each release's notes say what has and has not been played.
 - Source for the patches and the development log live in [corvus-workshop](https://github.com/Doctor-Pokemon/corvus-workshop).
 
 ## Licence
@@ -132,7 +132,7 @@ From the bottom of our hearts, thank you to everyone whose work and resources ma
 - And everyone who plays, tests and reports problems. Thank you!
 
 ## Release history (newest first)
-- **v1.2.0 — December 27, 2026.** All features may not be in final version. Mega Flygon, a challenge in Blackthorn City and a new Devastating Drake animation.
+- **v1.2.0 — December 27, 2026.** Mega Flygon, a challenge in Blackthorn City and a new Devastating Drake animation.
 - **v1.1.0 — December 25, 2026.** All features may not be in final version. Celebi, a Spiritomb quest, Zander's house, more Apricorn crafting and crash fixes.
 - **v1.0.0 — December 22, 2026.** All features may not be in final version. A new look and fixed walls for Victory Road, new warp pads, and story, crash and warp pad fixes.
 - **ALPHA 0.12.1.0 — December 17, 2026.** All features may not be in final version. Details for Lisa and Cathy, their Pokédex numbers, and a Pokédex message after a new evolution.
