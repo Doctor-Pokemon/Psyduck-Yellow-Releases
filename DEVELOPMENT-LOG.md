@@ -3,7 +3,7 @@
 A plain-language guide to what has changed, what you can play now, and what is
 still being built. Share this page with anyone following the project.
 
-**Last updated: December 25, 2026.**
+**Last updated: December 27, 2026.**
 
 [Watch LIVE testing with video and audio]()
 
@@ -1822,3 +1822,13 @@ Known issues: Save editors do not recognise the new Cubone and its Marowak yet; 
 - A Dragon-type challenge with Regice in the Ice Path. Moltres no longer appears in Victory Road.
 - After winning a league you now wake up in bed: in Pallet Town after Kanto, in New Bark Town after Johto.
 - Fixed: crashes found in play testing, including in the Bell Tower and the Ecruteak Dance Theater, when smashing rocks and when using the Pokémon Box Link.
+
+## December 27, 2026 — v1.2.0
+
+- **Builds on v1.1.0.** **All features may not be in final version.**
+- **Mega Flygon.** A new Mega Evolution, Ground and Dragon type, with a new Ability, Desert Spirit: Levitate and Tinted Lens in one.
+- **The Flygonite** is a gift from the Dragon Master in the Dragon's Den. If you already passed his quiz, talk to him again.
+- Once you have the Flygonite, something is waiting for you in Blackthorn City.
+- **Devastating Drake** now has its own animation.
+- **GPS Unit.** A new key item from Zander that shows the map you are on, where you stand and the way you face.
+- The title screen has a new look.
