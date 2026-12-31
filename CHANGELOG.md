@@ -2,6 +2,22 @@
 
 All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold. Newest first. See the [Releases](../../releases) page for the downloads and the patching page.
 
+## v2.0.0 — December 31, 2026
+
+- **Builds on v1.2.0.**
+- **Online trading** in the Wi-Fi Club room now works, including Psyduck Yellow's own Pokémon and held items. Fixed: the game could crash on the way into the Wi-Fi Club.
+- **Strange interference at the Radio Towers.** After your Johto Hall of Fame, once you have the EXPN Card, visit a Radio Tower. Temporal Rifts lead to Paradox Pokémon.
+- **Ultra Wormholes.** Once the rift story is done, one opens each day, with an Ultra Beast on the other side.
+- **More legendary and mythical Pokémon have places of their own** after your Johto Hall of Fame, including Cobalion, Virizion, Terrakion, Zacian, Zamazenta, Enamorus and Zarude. Some only appear at certain times, or once you have done something first.
+- **Trouble at Moomoo Farm.** Something is chasing the Miltank.
+- **The Pokédex has two lists:** the National Pokédex (Nos. 1 to 251) and the International Pokédex (everything).
+- Gastly now lives in the Burned Tower instead of Sprout Tower. Volbeat and Illumise are now found in the Johto Safari Zone. Registeel has moved within Mt. Mortar.
+- The Beast Ball has new art.
+- Fixed: crashes when walking from one area into the next, including at Azalea Town and on the Route 45 bridge.
+- Fixed: the Lavender Radio Tower's Director, who gives the EXPN Card, could be missing.
+- Fixed: the Kimono Girls' ceremony could be reached without helping the one in Ilex Forest.
+- **End credits:** a special thank-you to StarMe, whose fan server makes online play possible.
+
 ## v1.2.0 — December 27, 2026
 
 - **Builds on v1.1.0.**

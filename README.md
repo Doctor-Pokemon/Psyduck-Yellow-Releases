@@ -3,13 +3,13 @@
 Downloads for **Pokémon Psyduck Yellow**, an unofficial fan project that rebuilds Pokémon Yellow's Kanto campaign inside Pokémon HeartGold (starting Psyduck / Eevee, and more).
 
 > ## Testing, bug fixes, and other updates will continue if/as needed.
-> The newest release (**v1.2.0**) is out now. If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
+> The newest release (**v2.0.0**) is out now. If you run into any problem, please let us know by submitting an official Issue in the Issues section of this repository: https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/issues
 > The **Kanto campaign (Pallet Town to your first Hall of Fame)** and the **Johto postgame (to the second Hall of Fame)** are built, plus **crafting** and **Bill's Garden**. Expect bugs, including softlocks.
 
 ## The game in plain words
 Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold**. You start with **Psyduck or Eevee**; and Kanto's towns, gyms, Team Rocket plots, Elite Four and Champion Blue follow Yellow's teams and dialogue. Kanto runs from Pallet Town to the first Hall of Fame; then Johto (HeartGold's own region) opens as a full postgame, through the Johto League to a second Hall of Fame.
 
-## Features (v1.2.0)
+## Features (v2.0.0)
 ### Story and regions
 - Pokémon Yellow's Kanto story retold inside Pokémon HeartGold: start with Psyduck or Eevee, and meet Yellow's trainers, teams, wild Pokémon and dialogue on the way to Champion Blue and your first Hall of Fame.
 - Jesse and James of Team Rocket (with Meowth) battle you as real two-trainer double battles, with Yellow's teams, and say farewell at the Indigo Plateau later on.
@@ -20,7 +20,7 @@ Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold
 - Bill's Garden. After Bill gives you an Eevee in Johto, visit his Sea Cottage on Route 25 again: he leads you through a Secret Tunnel to his hidden garden, where Grass Pokémon from every region live.
 
 ### Pokémon
-- Built so the whole National Pokédex can be obtained in one single-player game: no trading and no other games needed (Celebi is the exception in this version).
+- Built so the whole International Pokédex can be obtained in one single-player game: no trading and no other games needed.
 - A redesigned Eevee and Psyduck starter line, with new Eeveelutions and the Stellar-type Stellareon.
 - Four new fossil Pokémon (Raptozolt, Dracosaur, Dunklevish and Arctosaur, art by @MACKSFAKEMON), revived at the Pewter Museum.
 - Before your first Hall of Fame, Kanto's wild Pokémon are the original 151, in the places FireRed and LeafGreen use. Afterwards a second set of wild Pokémon spreads the whole National Pokédex over Kanto and Johto.
@@ -53,7 +53,7 @@ Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold
 - The Kanto Gym Leaders give Stellar Sandwich ingredients with their Badges, and Meowth hosts Pokémon Talk on the radio after the Jesse and James farewell.
 - The Oval Charm and the Exp. Charm work from the Bag, and warp panels stand in the Pokémon Centers of Fly-point towns.
 
-## Where it stands right now (v1.2.0)
+## Where it stands right now (v2.0.0)
 - **Built:** Pallet Town through Vermilion, Pokémon Tower, Celadon and the Rocket Hideout, Routes 8 and 11–18, Fuchsia, Saffron (with Silph Co.), Seafoam and Viridian gyms, Route 22, Victory Road, the Indigo Plateau League and the Hall of Fame; the Johto postgame with its eight Gyms, the Johto League, Red and the second Hall of Fame; crafting; and Bill's Garden.
 - **Played by the developer:** The developer has played New Game through the Kanto league and first Hall of Fame, and through the Johto league and second Hall of Fame, on a real 3DS, and has played most of the content after the second Hall of Fame. Most of the newest changes have been checked in emulator tests only. An automatic crash check runs this project's scenes in the emulator before release. Expect bugs, including possible softlocks.
 - **New in 0050:** your starter Eevee can evolve into all eight Eeveelutions and the new Stellar-type **Novareon** (use a Sandwich); plus fixes for the starters' evolution screen and summary sprites.
@@ -61,6 +61,7 @@ Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold
 - **New in 0081:** Novareon's own Pokédex entry and follower, Champion Blue, item balls in Silph Co., the Tower, the Rocket Hideout and Victory Road, Moltres, and fixes for trainer teams, the Game Corner and the Silph exit.
 - **New in 0105:** Pokémon Tower, Mt. Moon, Rock Tunnel, Rocket Hideout, Silph Co., the Pokémon Mansion, Viridian Gym, Victory Road and the Safari Zone rebuilt from Yellow's maps with their puzzles; a black-screen fix in Vermilion's Pokémon Center; a Pokédex registration fix.
 - **New in 0110:** the VS banners name the Elite Four and Champion Blue, Strength works with Kanto badges, Victory Road has real boulders, visible switches and Yellow's first-switch puzzle on 2F, and Novareon counts on the Trainer Card.
+- **New in v2.0.0:** Online trading in the Wi-Fi Club room now works, including Psyduck Yellow's own Pokémon and held items. Fixed: the game could crash on the way into the Wi-Fi Club. Strange interference at the Radio Towers. After your Johto Hall of Fame, once you have the EXPN Card, visit a Radio Tower. Temporal Rifts lead to Paradox Pokémon. Ultra Wormholes. Once the rift story is done, one opens each day, with an Ultra Beast on the other side. More legendary and mythical Pokémon have places of their own after your Johto Hall of Fame, including Cobalion, Virizion, Terrakion, Zacian, Zamazenta, Enamorus and Zarude. Some only appear at certain times, or once you have done something first. Trouble at Moomoo Farm. Something is chasing the Miltank. The Pokédex has two lists: the National Pokédex (Nos. 1 to 251) and the International Pokédex (everything). Gastly now lives in the Burned Tower instead of Sprout Tower. Volbeat and Illumise are now found in the Johto Safari Zone. Registeel has moved within Mt. Mortar. The Beast Ball has new art. Fixed: crashes when walking from one area into the next, including at Azalea Town and on the Route 45 bridge. Fixed: the Lavender Radio Tower's Director, who gives the EXPN Card, could be missing. Fixed: the Kimono Girls' ceremony could be reached without helping the one in Ilex Forest. End credits: a special thank-you to StarMe, whose fan server makes online play possible.
 - **New in v1.2.0:** Mega Flygon. A new Mega Evolution, Ground and Dragon type, with a new Ability, Desert Spirit: Levitate and Tinted Lens in one. The Flygonite is a gift from the Dragon Master in the Dragon's Den. If you already passed his quiz, talk to him again. Once you have the Flygonite, something is waiting for you in Blackthorn City. Devastating Drake now has its own animation. GPS Unit. A new key item from Zander that shows the map you are on, where you stand and the way you face. The title screen has a new look.
 - **New in v1.1.0:** Celebi can now be obtained. After your Johto Hall of Fame, Professor Oak calls: take what he gives you to Kurt, then to the Ilex Forest shrine. A new quest: an Odd Keystone, the wisps that fill it, and Spiritomb. Zander's house in Ecruteak City: meet Mystic and their pets, and be rewarded for what you have achieved. Apricorn crafting: more recipes, Kurt teaches some as you earn Johto badges, and you can now choose how many Balls to make at once. Wild Pokémon now open up in steps: the first two generations until your Kanto Hall of Fame, the first four after it, and the rest after your Johto Hall of Fame. A Dragon-type challenge with Regice in the Ice Path. Moltres no longer appears in Victory Road. After winning a league you now wake up in bed: in Pallet Town after Kanto, in New Bark Town after Johto. Fixed: crashes found in play testing, including in the Bell Tower and the Ecruteak Dance Theater, when smashing rocks and when using the Pokémon Box Link.
 - **New in v1.0.0:** Fixed: town story scenes that never started in Vermilion, Violet, Cianwood, Olivine, Mahogany and Blackthorn (for example, Steven now acts when you reach him in Vermilion). Fixed: crashes on real hardware when leaving some buildings in Goldenrod City, and when opening a wall map. Fixed: the warp pad menu sent you to the wrong town for Cianwood, Goldenrod and Ecruteak. New warp pads in Pallet Town, New Bark Town, the Lake of Rage, the Safari Zone, the Battle Frontier and at the Indigo Plateau. Victory Road has new art on all three floors, and its second and third floors have a new layout. Fixed: Victory Road's walls, cliffs and raised platforms did not match their art (invisible walls, cliffs you could walk through, edges that let you step onto a platform). Platforms now have closed north and east edges and are entered by their stairs, and the exit to the Indigo Plateau on the second floor is in the north wall. Fixed: Victory Road's entrance now works like other exits: you can walk across the doormat tiles, and only pressing down on them leaves the cave, so the first boulder can be pushed. Moltres in Victory Road now appears only after your first Kanto Hall of Fame, and it is gone for good once you catch it. Fixed: Cerulean City's name sign now appears when you enter the city. The man on Route 32 now stops you only once, and only if you have no Johto badge.
@@ -94,8 +95,24 @@ Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold
 - **Not built yet:** elevator floor menus (stairs for now), some stand-in textures, some Game Corner and Department Store extras, and visual polish.
 
 
+## Online trading
+Trade in the Wi-Fi Club room, including Psyduck Yellow's own Pokémon and the items they hold. **Both players need v2.0.0.**
+
+**Set up once**
+1. Have a 2.4 GHz Wi-Fi network that is open (no password) or uses WEP. A phone hotspot works. If you took the password off your hotspot for this, turn the hotspot off when you are done.
+2. On the game's title menu, open **Nintendo WFC Settings** and set up a connection to that network. Set **Auto-obtain DNS** to **No**, **Primary DNS** to **192.241.166.108** and **Secondary DNS** to **0.0.0.0**, then press **Save Settings**. (If you don't save, you get error 20110.)
+3. Go into the **Wi-Fi Club** once (downstairs in a Pokémon Center, middle counter) to get your Friend Code.
+4. Add each other's Friend Code in the **Pal Pad**.
+
+**Each trade**
+1. You both go into the Wi-Fi Club.
+2. One of you uses the PC in the room and picks **Trade**. The other talks to that player and picks **Apply**.
+3. Trade, then save.
+
+**Good to know:** the server (StarMe) is run by fans, not by Nintendo and not by us, so it may be down at times. Psyduck Yellow's own Pokémon can be traded in the Club room, but not on the GTS.
+
 ## Play it
-1. Open the latest page from the [Releases](../../releases) section (or the [hosted v1.2.0 patching page](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/release-v120/index.html)).
+1. Open the latest page from the [Releases](../../releases) section (or the [hosted v2.0.0 patching page](https://raw.githack.com/Doctor-Pokemon/Psyduck-Yellow-Releases/main/release-v200/index.html)).
 2. Select your **own, original, unmodified USA HeartGold `.nds`**.
 3. Click *Create my playable NDS*, wait for verification, then download it and load it in your DS emulator.
 4. Start a **New Game**. Saves from older prototypes are not supported.
@@ -132,6 +149,7 @@ From the bottom of our hearts, thank you to everyone whose work and resources ma
 - And everyone who plays, tests and reports problems. Thank you!
 
 ## Release history (newest first)
+- **v2.0.0 — December 31, 2026.** Online trading, Temporal Rifts and Ultra Wormholes, more legendary Pokémon spots and crash fixes.
 - **v1.2.0 — December 27, 2026.** Mega Flygon, a challenge in Blackthorn City and a new Devastating Drake animation.
 - **v1.1.0 — December 25, 2026.** All features may not be in final version. Celebi, a Spiritomb quest, Zander's house, more Apricorn crafting and crash fixes.
 - **v1.0.0 — December 22, 2026.** All features may not be in final version. A new look and fixed walls for Victory Road, new warp pads, and story, crash and warp pad fixes.
