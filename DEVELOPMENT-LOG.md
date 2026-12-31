@@ -1848,3 +1848,6 @@ Known issues: Save editors do not recognise the new Cubone and its Marowak yet; 
 - Fixed: the Lavender Radio Tower's Director, who gives the EXPN Card, could be missing.
 - Fixed: the Kimono Girls' ceremony could be reached without helping the one in Ilex Forest.
 - **End credits:** a special thank-you to StarMe, whose fan server makes online play possible.
+- **Portals start over.** Once you have caught all the Pokémon of a Wormhole or Rift set, it starts again with repeats.
+- **Forest spawns.** Exeggcute, Pinsir and Scyther now appear in Viridian Forest, Ilex Forest and the National Park. Fomantis, Vikavolt and Appletun appear in Ilex Forest after the Johto Hall of Fame.
+- **Fuchsia City:** the Kanto Safari Zone entrance has been removed.

@@ -14,7 +14,7 @@ Psyduck Yellow retells **Pokémon Yellow's Kanto story inside Pokémon HeartGold
 - Pokémon Yellow's Kanto story retold inside Pokémon HeartGold: start with Psyduck or Eevee, and meet Yellow's trainers, teams, wild Pokémon and dialogue on the way to Champion Blue and your first Hall of Fame.
 - Jesse and James of Team Rocket (with Meowth) battle you as real two-trainer double battles, with Yellow's teams, and say farewell at the Indigo Plateau later on.
 - A boy plays as Red in Kanto, in the overworld and in battle, and gets a Champion's outfit from his Aunt in New Bark Town, where you stay in Johto.
-- Kanto's dungeons are rebuilt from Yellow's maps with their puzzles: Mt. Moon, Rock Tunnel, the Pokémon Tower, the Rocket Hideout, Silph Co., the Pokémon Mansion and Victory Road. The Safari Zone is a copy of HeartGold's Safari Zone with Yellow's Safari Game and wild Pokémon.
+- Kanto's dungeons are rebuilt from Yellow's maps with their puzzles: Mt. Moon, Rock Tunnel, the Pokémon Tower, the Rocket Hideout, Silph Co., the Pokémon Mansion and Victory Road.
 - Without the Silph Scope, the Pokémon Tower's wild Pokémon are uncatchable GHOSTs and the Marowak on the sixth floor cannot be passed.
 - After the first Hall of Fame the Johto postgame opens: the S.S. Aqua, Johto's eight Gyms (their teams grow with your Johto badges), the Johto League, Red and a second Hall of Fame. More special things are waiting to be discovered in Johto.
 - Bill's Garden. After Bill gives you an Eevee in Johto, visit his Sea Cottage on Route 25 again: he leads you through a Secret Tunnel to his hidden garden, where Grass Pokémon from every region live.
