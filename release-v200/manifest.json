@@ -2,8 +2,8 @@
   "version": "0200-V200",
   "source_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
   "source_bytes": 134217728,
-  "output_sha256": "409337e0b364f7ee972591ded49f64a1cec1faa9aba0be6147e47b22f200ef47",
-  "output_bytes": 210878720,
+  "output_sha256": "3d4cdb5d37c279b539bc1992ddaa2a7cedf53d5361d1ccc68160c9bf31ad5434",
+  "output_bytes": 210915584,
   "output_name": "Pokemon Psyduck Yellow v2-0-0.nds",
   "cumulative": true,
   "roundtrip_verified": true,
@@ -30,9 +30,9 @@
       "sha256": "0c0a17f1400d5317054f0e74464b54c6b43144a20eb6aa6902d8ece347121689"
     },
     {
-      "url": "0039-art-to-v200-0722.xdelta",
-      "bytes": 4595518,
-      "sha256": "b9493724178a871b6f6ff02fe7f8ffe67cd808252190b485fa72bffe753026f5"
+      "url": "0039-art-to-v200-0723.xdelta",
+      "bytes": 4635380,
+      "sha256": "66cbb5ba720bd11c428922f81f22fbf64552816a703c8cb516cb0ec258e7d37e"
     }
   ]
 }

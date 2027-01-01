@@ -20,6 +20,9 @@ All notable changes to **Pokémon Psyduck Yellow**, an unofficial fan project th
 - **Portals start over.** Once you have caught all the Pokémon of a Wormhole or Rift set, it starts again with repeats.
 - **Forest spawns.** Exeggcute, Pinsir and Scyther now appear in Viridian Forest, Ilex Forest and the National Park. Fomantis, Vikavolt and Appletun appear in Ilex Forest after the Johto Hall of Fame.
 - **Fuchsia City:** the Kanto Safari Zone entrance has been removed.
+- **Walking sprites** for 28 Pokémon that showed a placeholder, Koraidon and Miraidon among them.
+- **The Future Temporal Rift** in Goldenrod's Radio Tower has moved to its proper spot.
+- Fixed: the garbled message when the Embedded Tower's Rayquaza Mega Evolves.
 
 ## v1.2.0 — December 27, 2026
 

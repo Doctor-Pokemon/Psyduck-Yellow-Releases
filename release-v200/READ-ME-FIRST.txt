@@ -25,7 +25,7 @@ HOW TO PLAY
 2. Choose your OWN, original, unmodified USA HeartGold .nds file (not another prototype).
 3. Click "Create my playable NDS", wait for the checks to finish, then download the result ("Pokemon Psyduck Yellow v2-0-0.nds") and load it in your DS emulator.
 4. Start a NEW GAME, or keep playing your v1.0.0, v1.1.0 or v1.2.0 save (back it up first). Never reuse emulator save states between versions.
-Nothing is uploaded; the patching happens in your browser and every step is hash-checked. Expected final SHA256: 409337e0b364f7ee972591ded49f64a1cec1faa9aba0be6147e47b22f200ef47
+Nothing is uploaded; the patching happens in your browser and every step is hash-checked. Expected final SHA256: 3d4cdb5d37c279b539bc1992ddaa2a7cedf53d5361d1ccc68160c9bf31ad5434
 
 OPTIONAL EXTRAS (3DS with TWiLight Menu; skip them if you play in an emulator)
 - Box art: On a 3DS (or DS) with TWiLight Menu, download IPKE.png (https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/releases/download/v2.0.0/IPKE.png) from this release and copy it to sd:/_nds/TWiLightMenu/boxart/IPKE.png. One picture covers every version of the game. TWiLight Menu prefers a picture named after the game file, so delete any 'Pokemon Psyduck Yellow ... .nds.png' in that folder (a box-art downloader may have made one) or it will show instead. The full-size cover is also a download here (https://github.com/Doctor-Pokemon/Psyduck-Yellow-Releases/releases/download/v2.0.0/boxart-full-size.png).
@@ -108,6 +108,7 @@ From the bottom of our hearts, thank you to everyone whose work and resources ma
 - xxalexsmashxx for the Meowth sprite sheet used for Team Rocket's Meowth.
 - An unknown artist for the Jesse and James overworld and battle sprites. If this is your work, please let us know so we can credit you by name.
 - The Generation 9 Pack for Pokémon Essentials (Eevee Expo (https://eeveeexpo.com/resources/1101/)) for several Gen 9 battle sprites, drawn by KingOfThe-X-Roads, Mak, Caruban, jinxed, leParagon, Sopita_Yorita, Azria, Mashirosakura, JordanosArt, Abnayami, OldSoulja, Katten, Divaruta 666, Clara, Skyflyer, AshnixsLaw, ace_stryfe and the contributors to the Smogon Sprite Project.
+- The Generation 9 Pack's overworld artists for the new walking sprites: Azria, DarkusShadow, EduarPokeN, Carmanekko, StarWolff and Caruban.
 - Serebii.net (https://www.serebii.net) for its Item Dex pictures and the game data we checked against.
 - PKHeX (https://github.com/kwsch/PKHeX) by kwsch and contributors for item artwork, and PKSM (https://github.com/FlagBrew/PKSM) by FlagBrew: the save editors we adapted for Psyduck Yellow.
 - RomPatcher.js by Marc Robledo (MIT licence) for the patch decoder in the patching page.

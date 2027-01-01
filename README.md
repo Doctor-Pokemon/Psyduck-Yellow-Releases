@@ -140,6 +140,7 @@ From the bottom of our hearts, thank you to everyone whose work and resources ma
 - xxalexsmashxx for the Meowth sprite sheet used for Team Rocket's Meowth.
 - An unknown artist for the Jesse and James overworld and battle sprites. If this is your work, please let us know so we can credit you by name.
 - The Generation 9 Pack for Pokémon Essentials ([Eevee Expo](https://eeveeexpo.com/resources/1101/)) for several Gen 9 battle sprites, drawn by KingOfThe-X-Roads, Mak, Caruban, jinxed, leParagon, Sopita_Yorita, Azria, Mashirosakura, JordanosArt, Abnayami, OldSoulja, Katten, Divaruta 666, Clara, Skyflyer, AshnixsLaw, ace_stryfe and the contributors to the Smogon Sprite Project.
+- The Generation 9 Pack's overworld artists for the new walking sprites: Azria, DarkusShadow, EduarPokeN, Carmanekko, StarWolff and Caruban.
 - [Serebii.net](https://www.serebii.net) for its Item Dex pictures and the game data we checked against.
 - [PKHeX](https://github.com/kwsch/PKHeX) by kwsch and contributors for item artwork, and [PKSM](https://github.com/FlagBrew/PKSM) by FlagBrew: the save editors we adapted for Psyduck Yellow.
 - RomPatcher.js by Marc Robledo (MIT licence) for the patch decoder in the patching page.
